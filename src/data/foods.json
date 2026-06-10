@@ -1,0 +1,242 @@
+[
+  {
+    "id": "1",
+    "name": "Ribeye Steak",
+    "category": "Protein",
+    "tags": ["Beef", "Grilled", "Rich"],
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥩"
+  },
+  {
+    "id": "2",
+    "name": "Atlantic Salmon",
+    "category": "Protein",
+    "tags": ["Fish", "Omega-3", "Grilled"],
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🐟"
+  },
+  {
+    "id": "3",
+    "name": "Grilled Chicken",
+    "category": "Protein",
+    "tags": ["Poultry", "Lean", "High-Protein"],
+    "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍗"
+  },
+  {
+    "id": "4",
+    "name": "Fresh Tofu",
+    "category": "Protein",
+    "tags": ["Plant-Based", "Soy", "Vegan"],
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🫘"
+  },
+  {
+    "id": "5",
+    "name": "Boiled Eggs",
+    "category": "Protein",
+    "tags": ["Breakfast", "Simple", "Egg"],
+    "image": "https://images.unsplash.com/photo-1587486913049-53fc88980cfc?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥚"
+  },
+  {
+    "id": "6",
+    "name": "Greek Yogurt",
+    "category": "Protein",
+    "tags": ["Dairy", "Probiotics", "Creamy"],
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥛"
+  },
+  {
+    "id": "7",
+    "name": "Roasted Turkey",
+    "category": "Protein",
+    "tags": ["Lean", "Holiday", "Poultry"],
+    "image": "https://images.unsplash.com/photo-1518492104633-130d0cc84637?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🦃"
+  },
+  {
+    "id": "8",
+    "name": "Garlic Shrimp",
+    "category": "Protein",
+    "tags": ["Seafood", "Shellfish", "Garlic"],
+    "image": "https://images.unsplash.com/photo-1559737607-23769293f9f0?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍤"
+  },
+  {
+    "id": "9",
+    "name": "Lentil Dahl",
+    "category": "Protein",
+    "tags": ["Legumes", "Spicy", "Vegan"],
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍲"
+  },
+  {
+    "id": "10",
+    "name": "Seared Tuna",
+    "category": "Protein",
+    "tags": ["Seafood", "Fish", "Omega-3"],
+    "image": "https://images.unsplash.com/photo-1501595091296-3a9f4ecf400e?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍣"
+  },
+  {
+    "id": "11",
+    "name": "Sweet Potato",
+    "category": "Carb",
+    "tags": ["Root Veggie", "Sweet", "Fiber"],
+    "image": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍠"
+  },
+  {
+    "id": "12",
+    "name": "Brown Rice",
+    "category": "Carb",
+    "tags": ["Grain", "Whole Food", "Fiber"],
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍚"
+  },
+  {
+    "id": "13",
+    "name": "Quinoa Bowl",
+    "category": "Carb",
+    "tags": ["Superfood", "Grain", "Gluten-Free"],
+    "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🌾"
+  },
+  {
+    "id": "14",
+    "name": "Sourdough Bread",
+    "category": "Carb",
+    "tags": ["Bakery", "Fermented", "Toast"],
+    "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍞"
+  },
+  {
+    "id": "15",
+    "name": "Whole Wheat Pasta",
+    "category": "Carb",
+    "tags": ["Italian", "Pasta", "Hearty"],
+    "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍝"
+  },
+  {
+    "id": "16",
+    "name": "Rolled Oats",
+    "category": "Carb",
+    "tags": ["Breakfast", "Oats", "Warm"],
+    "image": "https://images.unsplash.com/photo-1517881917430-e70dfb3610aa?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥣"
+  },
+  {
+    "id": "17",
+    "name": "Roasted Potato",
+    "category": "Carb",
+    "tags": ["Classic", "Starchy", "Comfort"],
+    "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥔"
+  },
+  {
+    "id": "18",
+    "name": "Sweet Corn",
+    "category": "Carb",
+    "tags": ["Sweet", "Summer", "Yellow"],
+    "image": "https://images.unsplash.com/photo-1551754625-e0294101e4fd?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🌽"
+  },
+  {
+    "id": "19",
+    "name": "Avocado Toast",
+    "category": "Carb",
+    "tags": ["Trendy", "Healthy Fat", "Brunch"],
+    "image": "https://images.unsplash.com/photo-1541532713592-79a0317b6b77?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥑"
+  },
+  {
+    "id": "20",
+    "name": "Broccoli Florets",
+    "category": "Veg",
+    "tags": ["Cruciferous", "Green", "Fiber"],
+    "image": "https://images.unsplash.com/photo-1459411621453-7b0397784fbc?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥦"
+  },
+  {
+    "id": "21",
+    "name": "Baby Spinach",
+    "category": "Veg",
+    "tags": ["Leafy Green", "Iron", "Salad"],
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥬"
+  },
+  {
+    "id": "22",
+    "name": "Asparagus Spears",
+    "category": "Veg",
+    "tags": ["Spring", "Grilled", "Green"],
+    "image": "https://images.unsplash.com/photo-1464454709829-11400288e7be?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🎍"
+  },
+  {
+    "id": "23",
+    "name": "Cherry Tomatoes",
+    "category": "Veg",
+    "tags": ["Juicy", "Sweet", "Red"],
+    "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍅"
+  },
+  {
+    "id": "24",
+    "name": "Crisp Cucumber",
+    "category": "Veg",
+    "tags": ["Hydrating", "Crunchy", "Fresh"],
+    "image": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥒"
+  },
+  {
+    "id": "25",
+    "name": "Bell Peppers",
+    "category": "Veg",
+    "tags": ["Colorful", "Sweet", "Crunchy"],
+    "image": "https://images.unsplash.com/photo-1566393028639-d108a42c46a7?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🫑"
+  },
+  {
+    "id": "26",
+    "name": "Portobello Mushroom",
+    "category": "Veg",
+    "tags": ["Savory", "Umami", "Earthy"],
+    "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍄"
+  },
+  {
+    "id": "27",
+    "name": "Roasted Cauliflower",
+    "category": "Veg",
+    "tags": ["Cruciferous", "Mild", "Earthy"],
+    "image": "https://images.unsplash.com/photo-1568584711271-700249a982f2?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🥦"
+  },
+  {
+    "id": "28",
+    "name": "Dark Chocolate",
+    "category": "Other",
+    "tags": ["Sweet", "Antioxidants", "Dessert"],
+    "image": "https://images.unsplash.com/photo-1511381939415-e44015466834?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍫"
+  },
+  {
+    "id": "29",
+    "name": "Mixed Berries",
+    "category": "Other",
+    "tags": ["Sweet", "Fruit", "Antioxidants"],
+    "image": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🍓"
+  },
+  {
+    "id": "30",
+    "name": "Raw Almonds",
+    "category": "Other",
+    "tags": ["Nuts", "Snack", "Healthy Fat"],
+    "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&auto=format&fit=crop&q=80",
+    "emoji": "🫘"
+  }
+]
