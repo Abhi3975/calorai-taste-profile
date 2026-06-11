@@ -2,6 +2,12 @@
 
 A premium, gesture-driven React Native (Expo SDK 54) mobile application designed for both iOS and Android. Recreated with pixel-perfect accuracy from the CalorAI Figma designs, it features a modern frosted-glass card aesthetic, 60fps card swiping physics, a custom dynamic "Taste DNA" results parser, and a floating navigation dock.
 
+## 🚀 Standalone Build Links (Expo EAS)
+
+For quick testing and evaluation, download the standalone build artifacts generated via EAS Build:
+- **🍏 iOS Simulator Build:** [Download iOS Build (Expo)](https://expo.dev/accounts/abhijeet_k3/projects/calorai-taste-profile/builds/ccdc7959-5c55-48d9-902f-30f09d2280f1)
+- **🤖 Android APK Build:** [Download Android APK Build (Expo)](https://expo.dev/accounts/abhijeet_k3/projects/calorai-taste-profile/builds/5b170abb-ce74-4a71-9d8c-80e58bfb0313)
+
 ## 🎨 Design System & Aesthetics
 - **Theme:** Ultra-sleek dark mode.
 - **Backgrounds:** Deep space-black/dark-blue (`#080B10`)
